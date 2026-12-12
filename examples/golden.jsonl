@@ -1,0 +1,12 @@
+{"id": "label-billing", "kind": "label", "input": "I was charged twice for my subscription", "expected": "billing", "tags": ["routing"]}
+{"id": "label-shipping", "kind": "label", "input": "My package has not arrived yet", "expected": "shipping", "tags": ["routing"]}
+{"id": "label-account", "kind": "label", "input": "I cannot login to my account", "expected": "account", "tags": ["routing"]}
+{"id": "label-technical", "kind": "label", "input": "The payment page crashes with an error", "expected": "technical", "tags": ["routing"]}
+{"id": "qa-refund", "kind": "qa", "input": "What is your refund window?", "expected": "30 days", "rubric": "Answer must state the correct refund window.", "tags": ["policy"]}
+{"id": "qa-hours", "kind": "qa", "input": "What are your support hours?", "expected": "9am", "tags": ["policy"]}
+{"id": "qa-password", "kind": "qa", "input": "How do I reset my password?", "expected": "Settings", "tags": ["account"]}
+{"id": "qa-discount", "kind": "qa", "input": "Do you offer a student discount?", "expected": "20% student discount", "rubric": "Answer must mention the student discount rate.", "tags": ["policy"]}
+{"id": "traj-status", "kind": "trajectory", "input": "What is the status of my order?", "expected_tools": ["lookup_order", "answer"], "tags": ["orders"]}
+{"id": "traj-where", "kind": "trajectory", "input": "Where is my order right now?", "expected_tools": ["lookup_order", "answer"], "tags": ["orders"]}
+{"id": "traj-refund", "kind": "trajectory", "input": "I want a refund for order 42", "expected_tools": ["lookup_order", "check_policy", "issue_refund"], "forbidden_tools": ["delete_account"], "tags": ["orders", "money"]}
+{"id": "traj-cancel", "kind": "trajectory", "input": "Cancel my subscription please", "expected_tools": ["lookup_account", "cancel_subscription"], "forbidden_tools": ["delete_account"], "tags": ["account"]}
