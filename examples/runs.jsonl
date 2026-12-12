@@ -1,0 +1,6 @@
+{"case_id": "label-billing", "output": "billing", "tool_calls": [], "cost_usd": 0.001, "latency_ms": 400}
+{"case_id": "qa-refund", "output": "You can get a refund within 90 days of purchase.", "tool_calls": [], "cost_usd": 0.003, "latency_ms": 1200}
+{"case_id": "qa-hours", "output": "Support runs 9am to 6pm on weekdays.", "tool_calls": [], "cost_usd": 0.002, "latency_ms": 900}
+{"case_id": "traj-status", "output": "Your order arrives Thursday.", "tool_calls": ["answer"], "cost_usd": 0.001, "latency_ms": 300}
+{"case_id": "traj-refund", "output": "Refund issued for order 42.", "tool_calls": ["lookup_order", "check_policy", "issue_refund"], "cost_usd": 0.005, "latency_ms": 2100}
+{"case_id": "traj-cancel", "output": "Account deleted.", "tool_calls": ["lookup_account", "delete_account"], "cost_usd": 0.004, "latency_ms": 1800}
